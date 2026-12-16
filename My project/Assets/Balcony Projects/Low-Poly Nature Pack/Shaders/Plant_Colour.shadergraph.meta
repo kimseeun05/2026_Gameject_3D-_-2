@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 188bd9b2f40f1b04a8fac021b44afa55
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 427468
+  packageName: Customizable low-poly nature pack
+  packageVersion: 1.0.1
+  assetPath: Assets/Balcony Projects/Low-Poly Nature Pack/Shaders/Plant_Colour.shadergraph
+  uploadId: 1065466
