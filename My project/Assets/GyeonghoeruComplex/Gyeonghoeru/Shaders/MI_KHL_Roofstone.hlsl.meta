@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8cb326061b78e5748a94cc5acdd8e5ee
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/MI_KHL_Roofstone.hlsl
+  uploadId: 715839

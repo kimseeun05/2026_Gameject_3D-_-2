@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6f7e3c297b7dd4744900b1c18cf0cc6b
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/MI_KHL_Land01A.hlsl
+  uploadId: 715839

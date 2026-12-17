@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 48beaf739c2e12b4d94ab0ce19cd3e61
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/LargeWorldCoordinates.hlsl
+  uploadId: 715839

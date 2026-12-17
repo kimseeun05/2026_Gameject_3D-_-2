@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: abc00000000011632532999267538202
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/MI_KHL_SM_KHL_HayebdongjaSton.shader
+  uploadId: 715839

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4a8f9caedd2699c4fa5927a1ec74dedf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Scenes/Demo_GyeonghoeruSettings.lighting
+  uploadId: 715839

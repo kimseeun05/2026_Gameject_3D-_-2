@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 906ebf742d4b83249a5d03ca3b462817
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/MI_KHL_Stonebridge01A.hlsl
+  uploadId: 715839

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4a00fd046cbd5294b86716aba5b9b2af
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/MI_KHL_Giwa02A.hlsl
+  uploadId: 715839

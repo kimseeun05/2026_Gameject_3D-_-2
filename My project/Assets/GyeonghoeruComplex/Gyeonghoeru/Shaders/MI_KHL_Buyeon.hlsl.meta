@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a02d5e16f4f3bce4aa7682b75ad7e0ad
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/MI_KHL_Buyeon.hlsl
+  uploadId: 715839

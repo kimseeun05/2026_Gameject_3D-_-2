@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 43bed57d7d0a26845bf7c01425729809
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 304856
+  packageName: KHS - Gyeonghoeru, Gyeongbokgung
+  packageVersion: 1.0
+  assetPath: Assets/GyeonghoeruComplex/Gyeonghoeru/Shaders/MI_KHL_Doorpaper01A.hlsl
+  uploadId: 715839
