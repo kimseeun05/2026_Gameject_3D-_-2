@@ -22,4 +22,19 @@ public class PlayerInteractor : MonoBehaviour
         nearby.ShowPrompt(false);
         nearby = null;
     }
+    public void OnInteract(InputValue value)
+    {
+        if (!value.isPressed) return;
+        if (openPanel != null)             // 열려 있으면 닫기
+        {
+            openPanel.SetActive(false);
+            openPanel = null;
+            mover.canMove = true;
+            return;
+        }
+        if (nearby == null) return;        // 가까운 작품이 없으면 무시
+        openPanel = nearby.panel;
+        openPanel.SetActive(true);
+        mover.canMove = false;
+    }
 }
